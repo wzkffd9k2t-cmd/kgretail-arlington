@@ -1,0 +1,12 @@
+{
+  "name": "kgretail-arlington",
+  "compatibility_date": "2026-12-15",
+  // Route, not Custom Domain: kgretail.com itself stays on the kgretail-landing Worker.
+  "routes": [{ "pattern": "kgretail.com/arlington-development*", "zone_name": "kgretail.com" }],
+  "workers_dev": false,
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "none"
+  }
+}
